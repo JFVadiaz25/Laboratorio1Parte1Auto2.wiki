@@ -31,4 +31,4 @@ Con los hiperparametros 8 vecinos para KNN, 20 arboles para Random Forest y 20 e
 
 ## Respuestas a las preguntas de análisis planteadas.
 
-En las siguientes paginas de la Wiki encontraras los puntos de desarrollados
+En las siguientes paginas de la Wiki o en el Notebook [Laboratorio1Parte1.ipynb](https://github.com/JFVadiaz25/Laboratorio1Parte1Auto2/blob/main/Laboratorio1Parte1.ipynb) encontraras los puntos de desarrollados
